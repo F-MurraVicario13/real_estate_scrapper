@@ -1,0 +1,53 @@
+version: '3.8'
+
+services:
+  real-estate-scraper:
+    build: .
+    container_name: real_estate_scraper
+    environment:
+      - PYTHONUNBUFFERED=1
+      - CHROMEDRIVER_PATH=/usr/local/bin/chromedriver
+    volumes:
+      # Mount output directory to save results on host
+      - ./output:/app/output
+      - ./logs:/app/logs
+      # Mount config file if you want to customize settings
+      - ./config.json:/app/config.json:ro
+    restart: unless-stopped
+    # Uncomment to run scraper on schedule
+    # command: python scheduled_scraper.py
+    
+  # Optional: Add a database service for storing results
+  postgres:
+    image: postgres:15-alpine
+    container_name: real_estate_db
+    environment:
+      POSTGRES_DB: real_estate
+      POSTGRES_USER: scraper
+      POSTGRES_PASSWORD: scraper_password
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql
+    ports:
+      - "5432:5432"
+    restart: unless-stopped
+
+  # Optional: Add pgAdmin for database management
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    container_name: real_estate_pgadmin
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@example.com
+      PGADMIN_DEFAULT_PASSWORD: admin
+    ports:
+      - "8080:80"
+    depends_on:
+      - postgres
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
+
+networks:
+  default:
+    name: real_estate_network

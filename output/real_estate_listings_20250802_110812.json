@@ -1,0 +1,74 @@
+[
+  {
+    "timestamp": "2025-08-02T11:04:50.549487",
+    "source": "zillow",
+    "index": 0,
+    "price": "$499,999",
+    "address": "310 Huntington Avenue, Bronx, NY 10465",
+    "link": "https://www.zillow.com/homedetails/310-Huntington-Ave-Bronx-NY-10465/142699561_zpid/"
+  },
+  {
+    "timestamp": "2025-08-02T11:04:50.672244",
+    "source": "zillow",
+    "index": 1,
+    "price": "$329,000",
+    "address": "100 W 57th St APT 18G, Manhattan, NY 10019",
+    "link": "https://www.zillow.com/homedetails/100-W-57th-St-APT-18G-Manhattan-NY-10019/72519065_zpid/"
+  },
+  {
+    "timestamp": "2025-08-02T11:04:50.747823",
+    "source": "zillow",
+    "index": 2,
+    "price": "$324,900",
+    "address": "125 Eastern Parkway #4C, Brooklyn, NY 11238",
+    "link": "https://www.zillow.com/homedetails/125-Eastern-Pkwy-APT-4C-Brooklyn-NY-11238/244987836_zpid/"
+  },
+  {
+    "timestamp": "2025-08-02T11:04:50.823856",
+    "source": "zillow",
+    "index": 3,
+    "price": "$250,001",
+    "address": "850 E 39th St #1, Brooklyn, NY 11210",
+    "link": "https://www.zillow.com/homedetails/850-E-39th-St-1-Brooklyn-NY-11210/452245036_zpid/"
+  },
+  {
+    "timestamp": "2025-08-02T11:04:50.897176",
+    "source": "zillow",
+    "index": 4,
+    "price": "$445,000",
+    "address": "100 W 57th St #17IH, New York, NY 10019",
+    "link": "https://www.zillow.com/homedetails/100-W-57th-St-17IH-New-York-NY-10019/72519078_zpid/"
+  },
+  {
+    "timestamp": "2025-08-02T11:04:50.996231",
+    "source": "zillow",
+    "index": 5,
+    "price": "$649,000",
+    "address": "775 Barlow avenue, Staten Island, NY 10312",
+    "link": "https://www.zillow.com/homedetails/775-Barlow-Ave-Staten-Island-NY-10312/32356413_zpid/"
+  },
+  {
+    "timestamp": "2025-08-02T11:04:51.068001",
+    "source": "zillow",
+    "index": 6,
+    "price": "$349,000",
+    "address": "58 Saint Nicholas Ave #6, Brooklyn, NY 11237",
+    "link": "https://www.zillow.com/homedetails/58-Saint-Nicholas-Ave-6-Brooklyn-NY-11237/440959976_zpid/"
+  },
+  {
+    "timestamp": "2025-08-02T11:04:51.140399",
+    "source": "zillow",
+    "index": 7,
+    "price": "$189,900",
+    "address": "100 W 57th St #4J, New York, NY 10019",
+    "link": "https://www.zillow.com/homedetails/100-W-57th-St-4J-New-York-NY-10019/451023726_zpid/"
+  },
+  {
+    "timestamp": "2025-08-02T11:04:51.212749",
+    "source": "zillow",
+    "index": 8,
+    "price": "$94,000",
+    "address": "45 N Elliot Place #6G, Brooklyn, NY 11205",
+    "link": "https://www.zillow.com/homedetails/45-N-Elliot-Pl-6G-Brooklyn-NY-11205/455236741_zpid/"
+  }
+]

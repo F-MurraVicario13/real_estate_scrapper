@@ -1,0 +1,124 @@
+{
+    "locations": [
+      "New York, NY",
+      "Los Angeles, CA",
+      "Chicago, IL",
+      "Houston, TX",
+      "Phoenix, AZ",
+      "Philadelphia, PA",
+      "San Antonio, TX",
+      "San Diego, CA",
+      "Dallas, TX",
+      "San Jose, CA",
+      "Austin, TX",
+      "Jacksonville, FL",
+      "Fort Worth, TX",
+      "Columbus, OH",
+      "Charlotte, NC",
+      "San Francisco, CA",
+      "Indianapolis, IN",
+      "Seattle, WA",
+      "Denver, CO",
+      "Washington, DC",
+      "Boston, MA",
+      "El Paso, TX",
+      "Detroit, MI",
+      "Nashville, TN",
+      "Portland, OR",
+      "Memphis, TN",
+      "Oklahoma City, OK",
+      "Las Vegas, NV",
+      "Louisville, KY",
+      "Baltimore, MD",
+      "Milwaukee, WI",
+      "Albuquerque, NM",
+      "Tucson, AZ",
+      "Fresno, CA",
+      "Mesa, AZ",
+      "Sacramento, CA",
+      "Atlanta, GA",
+      "Kansas City, MO",
+      "Colorado Springs, CO",
+      "Miami, FL",
+      "Raleigh, NC",
+      "Omaha, NE",
+      "Long Beach, CA",
+      "Virginia Beach, VA",
+      "Oakland, CA",
+      "Minneapolis, MN",
+      "Tulsa, OK",
+      "Arlington, TX",
+      "Tampa, FL",
+      "New Orleans, LA"
+    ],
+    "sites": {
+      "zillow": true,
+      "realtor": true
+    },
+    "schedule": {
+      "daily_at": "09:00",
+      "enabled": true,
+      "run_on_startup": true
+    },
+    "output": {
+      "directory": "/app/output",
+      "formats": ["csv", "json"],
+      "include_timestamp": true,
+      "separate_by_location": false,
+      "separate_by_site": false
+    },
+    "scraper_settings": {
+      "headless": true,
+      "max_pages_per_site": 3,
+      "delay_between_locations": 5,
+      "delay_between_pages": 3,
+      "timeout": 30,
+      "retry_attempts": 3,
+      "user_agents": [
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ]
+    },
+    "filters": {
+      "min_price": null,
+      "max_price": null,
+      "min_bedrooms": null,
+      "max_bedrooms": null,
+      "property_types": ["house", "condo", "townhouse"],
+      "exclude_keywords": ["mobile home", "manufactured"]
+    },
+    "notifications": {
+      "enabled": false,
+      "email": {
+        "smtp_server": "smtp.gmail.com",
+        "smtp_port": 587,
+        "username": "",
+        "password": "",
+        "to_address": "",
+        "send_on_completion": true,
+        "send_on_error": true
+      },
+      "webhook": {
+        "url": "",
+        "enabled": false
+      }
+    },
+    "database": {
+      "enabled": false,
+      "type": "postgresql",
+      "host": "postgres",
+      "port": 5432,
+      "database": "real_estate",
+      "username": "scraper",
+      "password": "scraper_password",
+      "table_name": "listings"
+    },
+    "logging": {
+      "level": "INFO",
+      "file": "/app/logs/scraper.log",
+      "max_file_size": "10MB",
+      "backup_count": 5,
+      "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+    }
+  }
